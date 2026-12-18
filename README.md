@@ -17,6 +17,10 @@ Olympiad Problems :
 
 -> https://checklist.spoi.org.in/  (most important)
 
+# Updates
+
+Update 1 - Wow ! I qualified for INOI-2027 via ZCO-2027 , cutoff was 33/200 for Male 12th Grade and I scored 68/200 :) (I scored more than twice :)
+
 ### See you all at...
 <a href="https://www.mit.edu/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=A31F34&width=650&lines=MASSACHUSETTS+INSTITUTE+OF+TECHNOLOGY;Cambridge%2C+Massachusetts%2C+USA+%F0%9F%8E%93" alt="Typing SVG" />
