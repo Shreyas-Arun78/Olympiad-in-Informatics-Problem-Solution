@@ -10,7 +10,7 @@ This repository is created for personal learning, educational, and training purp
 5. Contest Strategy - https://usaco.guide/general/contest-strategy
 6. Unlocking Your Intuition: How to Solve Hard Problems Easily ? - https://youtu.be/1f6N2UrCK6o?si=CQLWoGVU4yKQR07u
 7. Interview: Benjamin Qi - https://ioinformatics.org/interview/interview-benjamin-qi/27?event=july-2020
-8. SPOI - https://discord.gg/VHVHA9c6z (this group use to change their discord server every year! so you can ask Samik Goyal to join you (https://codeforces.com/profile/unforgettablepl)).
+8. SPOI - https://discord.gg/VHVHA9c6z (this group use to change their discord server every year!).
 
 
 # I am solving (and have solved) OI and CP problems from :
