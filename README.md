@@ -1,6 +1,9 @@
 # Olympiad-in-Informatics-Problem-Solution
 This repository is created for personal learning, educational, and training purposes as part of my journey towards achieving a Gold Medal at the International Olympiad in Informatics (IOI). It contains my solutions, observations, and problem-solving approaches for a wide variety of Olympiad in Informatics (OI) & Competitive Programming (CP) problems. The goal is to maintain a comprehensive collection of my learning, document the ideas and techniques I discover, and provide a useful resource for future revision and for other students preparing for OI competitions.
 
+[**NOTE** : I've solved lots of problems on my system but I forget to put it on this repo! so it might seems like that I have solved less problems. BTW I will try to upload all the solutions soon :) ]
+
+
 # Very Very Useful links of Olympiad Groups , guide , tips and techniques : 
 
 1. The Indian Olympiad in Informatics Community (IOIC) - https://codeforces.com/blog/entry/157532
